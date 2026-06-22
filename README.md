@@ -122,20 +122,20 @@ Used "All Devices" assignment for lab simplicity. In production, assignments tar
 
 ## Screenshots
 
-### MDM Authority Confirmed
-![MDM Authority](screenshots/01-mdm-authority-confirmed.png)
+### M365 Admin center Confirmed
+![MDM Authority](screenshots/01-m365-admin-center.png)
 
-### Device Enrolled
-![Device Enrolled](screenshots/02-device-enrolled.png)
+### Intune Admin Center
+![Device Enrolled](screenshots/02-intune-admin-center.png)
 
-### Compliance Policy Created
-![Compliance Policy](screenshots/09-compliance-policy-created.png)
+### Bitlocker
+![Compliance Policy](screenshots/09-device-health-bitlocker-secureboot-codeintegrity.png)
 
-### Compliance Policy Settings
-![Compliance Settings](screenshots/10-compliance-policy-settings.png)
+### System Security Settings
+![Compliance Settings](screenshots/10-system-security-settings.png)
 
-### Compliance Policy Active
-![Policy Active](screenshots/13-compliance-policy-active.png)
+### Compliance Policy Monitor
+![Policy Active](screenshots/12-compliance-policy-monitor-pending.png)
 
 ### Monitor Tab — Noncompliant Result
 ![Noncompliant](screenshots/14-compliance-policy-noncompliant-result.png)
